@@ -1,0 +1,117 @@
+2025-11-15 14:10:14 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\grouping.xml
+
+2025-11-15 14:12:42 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\grouping.xml
+
+2025-11-15 14:19:46 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\grouping.xml
+
+2025-11-15 14:21:07 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\grouping.xml
+
+2025-11-15 14:31:16 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\testng.xml
+
+2025-11-15 14:31:25 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-11-15 14:31:28 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-11-15 14:31:28 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-11-15 14:31:39 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-11-15 14:31:39 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-11-15 14:31:51 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-11-15 14:31:51 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-11-15 14:32:02 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-11-15 14:32:02 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-11-15 14:32:05 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-11-15 14:40:22 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\grouping.xml
+
+2025-11-15 14:40:54 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\grouping.xml
+
+2025-11-15 14:42:40 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\grouping.xml
+
+2025-11-15 14:48:56 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\grouping.xml
+
+2025-11-15 15:06:33 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\grouping.xml
+
+2025-11-15 15:06:37 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-11-15 15:06:38 INFO  TC001_AccountRegistrationtTest:19 - Clicked on My Account 
+2025-11-15 15:06:39 INFO  TC001_AccountRegistrationtTest:22 - Clicked on Register 
+2025-11-15 15:06:39 INFO  TC001_AccountRegistrationtTest:27 - Provided First Name 
+2025-11-15 15:06:39 INFO  TC001_AccountRegistrationtTest:30 - Provided Last Name 
+2025-11-15 15:06:39 INFO  TC001_AccountRegistrationtTest:33 - Provided Email 
+2025-11-15 15:06:39 INFO  TC001_AccountRegistrationtTest:36 - Provided Telephone 
+2025-11-15 15:06:39 INFO  TC001_AccountRegistrationtTest:39 - Provided Password 
+2025-11-15 15:06:40 INFO  TC001_AccountRegistrationtTest:42 - Provided Confrmed Password 
+2025-11-15 15:06:40 INFO  TC001_AccountRegistrationtTest:45 - Set Privacy Policy 
+2025-11-15 15:06:43 INFO  TC001_AccountRegistrationtTest:48 - Clicked on Continue 
+2025-11-15 15:06:45 INFO  TC001_AccountRegistrationtTest:60 - Finished TC_001_AccountRegistrationtTest
+2025-11-15 15:06:48 INFO  TC002_LoginTest:16 - Starting TC_002_LoginTest
+2025-11-15 15:06:50 INFO  TC002_LoginTest:45 -  Finished TC_002_LoginTest
+2025-11-15 15:12:42 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\grouping.xml
+
+2025-11-15 15:12:46 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-11-15 15:12:47 INFO  TC001_AccountRegistrationtTest:19 - Clicked on My Account 
+2025-11-15 15:12:48 INFO  TC001_AccountRegistrationtTest:22 - Clicked on Register 
+2025-11-15 15:12:48 INFO  TC001_AccountRegistrationtTest:27 - Provided First Name 
+2025-11-15 15:12:48 INFO  TC001_AccountRegistrationtTest:30 - Provided Last Name 
+2025-11-15 15:12:48 INFO  TC001_AccountRegistrationtTest:33 - Provided Email 
+2025-11-15 15:12:48 INFO  TC001_AccountRegistrationtTest:36 - Provided Telephone 
+2025-11-15 15:12:49 INFO  TC001_AccountRegistrationtTest:39 - Provided Password 
+2025-11-15 15:12:49 INFO  TC001_AccountRegistrationtTest:42 - Provided Confrmed Password 
+2025-11-15 15:12:49 INFO  TC001_AccountRegistrationtTest:45 - Set Privacy Policy 
+2025-11-15 15:12:51 INFO  TC001_AccountRegistrationtTest:48 - Clicked on Continue 
+2025-11-15 15:12:54 INFO  TC001_AccountRegistrationtTest:60 - Finished TC_001_AccountRegistrationtTest
+2025-11-15 15:12:57 INFO  TC002_LoginTest:16 - Starting TC_002_LoginTest
+2025-11-15 15:14:06 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\test-output\testng-failed.xml
+
+2025-11-15 15:14:11 INFO  TC002_LoginTest:16 - Starting TC_002_LoginTest
+2025-11-15 15:14:13 INFO  TC002_LoginTest:45 -  Finished TC_002_LoginTest
+2025-11-15 19:35:55 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-11-15 19:35:56 INFO  TC001_AccountRegistrationtTest:19 - Clicked on My Account 
+2025-11-15 19:35:56 INFO  TC001_AccountRegistrationtTest:22 - Clicked on Register 
+2025-11-15 19:35:56 INFO  TC001_AccountRegistrationtTest:27 - Provided First Name 
+2025-11-15 19:35:57 INFO  TC001_AccountRegistrationtTest:30 - Provided Last Name 
+2025-11-15 19:35:57 INFO  TC001_AccountRegistrationtTest:33 - Provided Email 
+2025-11-15 19:35:57 INFO  TC001_AccountRegistrationtTest:36 - Provided Telephone 
+2025-11-15 19:35:57 INFO  TC001_AccountRegistrationtTest:39 - Provided Password 
+2025-11-15 19:35:57 INFO  TC001_AccountRegistrationtTest:42 - Provided Confrmed Password 
+2025-11-15 19:35:57 INFO  TC001_AccountRegistrationtTest:45 - Set Privacy Policy 
+2025-11-15 19:36:00 INFO  TC001_AccountRegistrationtTest:48 - Clicked on Continue 
+2025-11-15 19:36:02 INFO  TC001_AccountRegistrationtTest:60 - Finished TC_001_AccountRegistrationtTest
+2025-11-15 19:36:05 INFO  TC002_LoginTest:16 - Starting TC_002_LoginTest
+2025-11-15 19:36:08 INFO  TC002_LoginTest:45 -  Finished TC_002_LoginTest
+2025-11-15 20:14:37 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-11-15 20:14:38 INFO  TC001_AccountRegistrationtTest:19 - Clicked on My Account 
+2025-11-15 20:14:38 INFO  TC001_AccountRegistrationtTest:22 - Clicked on Register 
+2025-11-15 20:14:38 INFO  TC001_AccountRegistrationtTest:27 - Provided First Name 
+2025-11-15 20:14:38 INFO  TC001_AccountRegistrationtTest:30 - Provided Last Name 
+2025-11-15 20:14:39 INFO  TC001_AccountRegistrationtTest:33 - Provided Email 
+2025-11-15 20:14:39 INFO  TC001_AccountRegistrationtTest:36 - Provided Telephone 
+2025-11-15 20:14:39 INFO  TC001_AccountRegistrationtTest:39 - Provided Password 
+2025-11-15 20:14:39 INFO  TC001_AccountRegistrationtTest:42 - Provided Confrmed Password 
+2025-11-15 20:14:39 INFO  TC001_AccountRegistrationtTest:45 - Set Privacy Policy 
+2025-11-15 20:14:42 INFO  TC001_AccountRegistrationtTest:48 - Clicked on Continue 
+2025-11-15 20:14:44 INFO  TC001_AccountRegistrationtTest:60 - Finished TC_001_AccountRegistrationtTest
+2025-11-15 20:14:47 INFO  TC002_LoginTest:16 - Starting TC_002_LoginTest
+2025-11-15 20:14:48 INFO  TC002_LoginTest:45 -  Finished TC_002_LoginTest
+2025-11-15 20:19:30 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-11-15 20:19:31 INFO  TC001_AccountRegistrationtTest:19 - Clicked on My Account 
+2025-11-15 20:19:31 INFO  TC001_AccountRegistrationtTest:22 - Clicked on Register 
+2025-11-15 20:19:32 INFO  TC001_AccountRegistrationtTest:27 - Provided First Name 
+2025-11-15 20:19:32 INFO  TC001_AccountRegistrationtTest:30 - Provided Last Name 
+2025-11-15 20:19:32 INFO  TC001_AccountRegistrationtTest:33 - Provided Email 
+2025-11-15 20:19:32 INFO  TC001_AccountRegistrationtTest:36 - Provided Telephone 
+2025-11-15 20:19:32 INFO  TC001_AccountRegistrationtTest:39 - Provided Password 
+2025-11-15 20:19:32 INFO  TC001_AccountRegistrationtTest:42 - Provided Confrmed Password 
+2025-11-15 20:19:32 INFO  TC001_AccountRegistrationtTest:45 - Set Privacy Policy 
+2025-11-15 20:19:35 INFO  TC001_AccountRegistrationtTest:48 - Clicked on Continue 
+2025-11-15 20:19:37 INFO  TC001_AccountRegistrationtTest:60 - Finished TC_001_AccountRegistrationtTest
+2025-11-15 20:19:40 INFO  TC002_LoginTest:16 - Starting TC_002_LoginTest
+2025-11-15 20:19:41 INFO  TC002_LoginTest:45 -  Finished TC_002_LoginTest
