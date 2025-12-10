@@ -55,13 +55,13 @@ public class SearchPage extends BasePage
 		
 		public void setQuantity(String qty)
 		{
-			txtquantity.clear();
-			txtquantity.sendKeys(qty);
+			type(txtquantity,qty);
+			
 		}
 		
 		public void addToCart()
 		{
-			btnaddToCart.click();
+			click(btnaddToCart);
 		}
 		
 		public boolean checkConfMsg()

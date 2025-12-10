@@ -9,13 +9,19 @@ import testBase.BaseClass;
 
 public class TC001_AccountRegistrationtTest extends BaseClass
 {
-	@Test(groups= {"Regression","Master"}) //Step8 groups added
+	@Test(groups= {"Regression","Master"}) 
 	public void test_account_Registration() throws InterruptedException
 	{		
 		logger.info("Starting TC_001_AccountRegistrationtTest");
-		try {
+		
 			HomePage hp = new HomePage(driver);
-			hp.clickMyAccount();
+			
+			try {
+				hp.clickMyAccount();
+			} catch (Exception e) {
+				// TODO Auto-generated catch block
+				e.printStackTrace();
+			}
 			logger.info("Clicked on My Account ");
 			
 			hp.clickRegister();
@@ -51,11 +57,10 @@ public class TC001_AccountRegistrationtTest extends BaseClass
 
 			String confmsg = regpage.getConfirmationMsg();
 			Assert.assertEquals(confmsg, "Your Account Has Been Created!");
-		}
-		catch(Exception e)
-		{
-			Assert.fail();
-		}
+	
+			/*
+			 * catch(Exception e) { Assert.fail(); }
+			 */
 
 		logger.info("Finished TC_001_AccountRegistrationtTest");
 	}

@@ -43,43 +43,50 @@ WebElement msgConfirmation;
 
 
 public void setFirstName(String fname) {
-	txtFirstname.sendKeys(fname);
+	
+	type(txtFirstname,fname);
 
 }
 
 public void setLastName(String lname) {
-	txtLasttname.sendKeys(lname);
+	
+	type(txtLasttname,lname);
 
 }
 
 public void setEmail(String email) {
-	txtEmail.sendKeys(email);
+	
+	type(txtEmail,email);
+	
 
 }
 
 public void setTelephone(String tel) {
-	txtTelephone.sendKeys(tel);
+	
+	type(txtTelephone,tel);
 
 }
 
 public void setPassword(String pwd) {
-	txtPassword.sendKeys(pwd);
+	type(txtPassword,pwd);
 
 }
 
 public void setConfirmPassword(String pwd) {
-	txtConfirmPassword.sendKeys(pwd);
+	type(txtConfirmPassword,pwd);
+	//txtConfirmPassword.sendKeys(pwd);
 
 }
 
 public void setPrivacyPolicy() {
-	chkdPolicy.click();
+	
+	click(chkdPolicy);
 
 }
 
 public void clickContinue() {
 	//sol1 
-	btnContinue.click();
+	click(btnContinue);
 	
 	//sol2 
 	//btnContinue.submit();

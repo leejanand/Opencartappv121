@@ -9,14 +9,23 @@ import java.util.Date;
 import java.util.Properties;
 
 import org.apache.commons.lang3.RandomStringUtils;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.interactions.Actions;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.Select;
+import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.AfterClass;
+import org.testng.annotations.AfterSuite;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Parameters;
+
+import jdk.internal.org.jline.utils.Log;
 
 import org.apache.logging.log4j.LogManager;//log4j
 import org.apache.logging.log4j.Logger;   //log4j
@@ -29,8 +38,11 @@ public class BaseClass {
 	public Properties p;
 	
 	
+ // ----------------- Setup before Class ------------------
+    
 	@BeforeClass(groups= {"Sanity","Regression","Master"})
 	@Parameters({"os", "browser"})
+	
 	public void setup(String os, String br) throws IOException
 	
 	{
@@ -57,18 +69,13 @@ public class BaseClass {
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 		driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(10));
 		
-		
 		driver.get(p.getProperty("appURL"));
 		driver.manage().window().maximize();
 	}
 	
-	@AfterClass(groups= {"Sanity","Regression","Master"})
-	public void tearDown()
-	{
-		driver.quit();
-	}
 	
-
+    // ---------------- Generate Random Test Data ----------------------
+    
 	public String randomeString()
 	{
 		String generatedString=RandomStringUtils.randomAlphabetic(5);
@@ -89,6 +96,8 @@ public class BaseClass {
 		return (str+"@"+num);
 	}
 	
+	// ---------------- Screenshot Methods ----------------------
+	
 	public String captureScreen(String tname) throws IOException {
 
 		String timeStamp = new SimpleDateFormat("yyyyMMddhhmmss").format(new Date());
@@ -103,6 +112,13 @@ public class BaseClass {
 			
 		return targetFilePath;
 
+	}
+	
+	@AfterClass(groups= {"Sanity","Regression","Master"})
+	public void tearDown()
+	{
+		driver.quit();
+		Log.info("Driver Closed");
 	}
 	
 	

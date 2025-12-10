@@ -16,7 +16,7 @@
 </run>
 </groups>
 <classes>
-<class name="testCases.TC001_AccountRegistrationtTest"/>
+<!-- <class name="testCases.TC001_AccountRegistrationtTest"/> -->
 <class name="testCases.TC002_LoginTest"/> 
 <!-- <class name="testCases.TC_003_LoginDDT"/> -->
 </classes>

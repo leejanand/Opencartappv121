@@ -8,13 +8,6 @@
     <parameter name="os" value="Windows"/>
     <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="testCases.TC004_SearchProductTest">
-        <methods>
-          <include name="verify_pruductSearch"/>
-          <include name="tearDown"/>
-          <include name="setup"/>
-        </methods>
-      </class> <!-- testCases.TC004_SearchProductTest -->
       <class name="testCases.TC006_EndToEndTest">
         <methods>
           <include name="tearDown"/>

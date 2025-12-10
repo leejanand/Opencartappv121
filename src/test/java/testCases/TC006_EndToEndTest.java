@@ -36,8 +36,8 @@ public class TC006_EndToEndTest extends BaseClass {
 	regpage.setEmail(email);// randomly generated the email
 			
 	regpage.setTelephone("1234567");
-	regpage.setPassword("test123");
-	regpage.setConfirmPassword("test123");
+	regpage.setPassword("test@123");
+	regpage.setConfirmPassword("test@123");
 	regpage.setPrivacyPolicy();
 	regpage.clickContinue();
 	Thread.sleep(3000);

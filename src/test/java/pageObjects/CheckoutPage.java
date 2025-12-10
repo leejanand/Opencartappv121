@@ -77,11 +77,14 @@ public class CheckoutPage extends BasePage{
 	
 
 	public void setfirstName(String firstName) {
-		txtfirstName.sendKeys(firstName);
+		
+		type(txtfirstName,firstName);
+		
 	}
 
 
 	public void setlastName(String lastName) {
+		
 		txtlastName.sendKeys(lastName);
 	}
 
@@ -107,22 +110,23 @@ public class CheckoutPage extends BasePage{
 
 
 	public void setCountry(String Country) {
-		new Select(drpCountry).selectByVisibleText(Country);
+		selectByVisibleText(drpCountry,Country);
+		
 	}
 
 
 	public void setState(String State) {
-		new Select(drpState).selectByVisibleText(State);
+		selectByVisibleText(drpState,State);
 	}
 	
 	public void clickOnContinueAfterBillingAddress()
 	{
-		btncontinueBillingAddress.click();
+		click(btncontinueBillingAddress);
 	}
 	
 	public void clickOnContinueAfterDeliveryAddress()
 	{
-		btncontinueDeliveryAddress.click();
+		click(btncontinueDeliveryAddress);
 	}
 	
 	

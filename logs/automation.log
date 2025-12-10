@@ -1,60 +1,839 @@
-2025-11-16 18:30:40 INFO  Utils:112 - [TestNG] Running:
+2025-12-10 12:41:42 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\testng.xml
+
+2025-12-10 12:42:33 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\testng.xml
+
+2025-12-10 12:42:42 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-12-10 12:47:22 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\testng.xml
+
+2025-12-10 12:47:25 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-12-10 12:48:30 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\testng.xml
+
+2025-12-10 12:48:33 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-12-10 12:54:17 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\testng.xml
+
+2025-12-10 12:54:20 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-12-10 12:58:23 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\testng.xml
+
+2025-12-10 12:58:26 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-12-10 13:02:03 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\testng.xml
+
+2025-12-10 13:02:06 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-12-10 13:06:47 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\testng.xml
+
+2025-12-10 13:06:48 INFO  WebDriverManager:1268 - Using chromedriver 143.0.7499.40 (resolved driver for Chrome 143)
+2025-12-10 13:06:48 INFO  WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\Leej\.cache\selenium\chromedriver\win64\143.0.7499.40\chromedriver.exe
+2025-12-10 13:07:29 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\testng.xml
+
+2025-12-10 13:07:30 INFO  WebDriverManager:1268 - Using chromedriver 142.0.7444.175 (resolved driver for Chrome 142)
+2025-12-10 13:07:30 INFO  WebDriverManager:1331 - Exporting webdriver.chrome.driver as C:\Users\Leej\.cache\selenium\chromedriver\win64\142.0.7444.175\chromedriver.exe
+2025-12-10 13:13:58 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\testng.xml
+
+2025-12-10 13:13:59 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\testng.xml
+
+2025-12-10 13:14:04 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-12-10 13:14:04 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-12-10 13:14:51 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\testng.xml
+
+2025-12-10 13:14:53 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-12-10 13:17:05 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\testng.xml
+
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 10 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 14 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Leej\AppData\Local\Temp\testng-eclipse-940765486\testng-customsuite.xml
+
+2025-12-10 13:17:56 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+2025-12-10 13:17:56 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@54afd745: 157 ms
+2025-12-10 13:17:56 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@525d79f0: 23 ms
+2025-12-10 13:17:57 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@2555fff0: 34 ms
+2025-12-10 13:17:57 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@29ad44e3: 58 ms
+2025-12-10 13:17:57 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@14bb2297: 16 ms
+2025-12-10 13:17:57 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@69adf72c: 0 ms
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 9 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 14 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:18:44 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Leej\AppData\Local\Temp\testng-eclipse-92824883\testng-customsuite.xml
+
+2025-12-10 13:18:44 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 5 ms.
+2025-12-10 13:18:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@2ca47471: 296 ms
+2025-12-10 13:18:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@327120c8: 19 ms
+2025-12-10 13:18:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@173b9122: 17 ms
+2025-12-10 13:18:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@726386ed: 16 ms
+2025-12-10 13:18:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@51650883: 11 ms
+2025-12-10 13:18:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@6c4f9535: 1 ms
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 10 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 13 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Leej\AppData\Local\Temp\testng-eclipse-1821729909\testng-customsuite.xml
+
+2025-12-10 13:19:33 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+2025-12-10 13:19:33 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@2ca47471: 131 ms
+2025-12-10 13:19:33 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@327120c8: 24 ms
+2025-12-10 13:19:33 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@173b9122: 32 ms
+2025-12-10 13:19:33 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@726386ed: 39 ms
+2025-12-10 13:19:33 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@51650883: 13 ms
+2025-12-10 13:19:33 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@6c4f9535: 0 ms
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 11 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 17 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Leej\AppData\Local\Temp\testng-eclipse-1710845605\testng-customsuite.xml
+
+2025-12-10 13:20:45 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 17 ms.
+2025-12-10 13:20:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@2ca47471: 187 ms
+2025-12-10 13:20:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@327120c8: 26 ms
+2025-12-10 13:20:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@173b9122: 20 ms
+2025-12-10 13:20:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@726386ed: 20 ms
+2025-12-10 13:20:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@51650883: 9 ms
+2025-12-10 13:20:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@6c4f9535: 0 ms
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 11 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 11 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Leej\AppData\Local\Temp\testng-eclipse--994892027\testng-customsuite.xml
+
+2025-12-10 13:23:25 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 5 ms.
+2025-12-10 13:23:25 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@2ca47471: 143 ms
+2025-12-10 13:23:25 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@327120c8: 39 ms
+2025-12-10 13:23:25 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@173b9122: 31 ms
+2025-12-10 13:23:25 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@726386ed: 62 ms
+2025-12-10 13:23:25 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@51650883: 15 ms
+2025-12-10 13:23:25 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@6c4f9535: 0 ms
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 10 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 14 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Leej\AppData\Local\Temp\testng-eclipse-2046578677\testng-customsuite.xml
+
+2025-12-10 13:23:43 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+2025-12-10 13:23:43 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@263f04ca: 102 ms
+2025-12-10 13:23:43 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@2ca65ce4: 19 ms
+2025-12-10 13:23:43 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@702ed190: 46 ms
+2025-12-10 13:23:44 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@fac80: 15 ms
+2025-12-10 13:23:44 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@57f791c6: 28 ms
+2025-12-10 13:23:44 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@51650883: 1 ms
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 9 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 14 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:24:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:24:31 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Leej\AppData\Local\Temp\testng-eclipse--1906069368\testng-customsuite.xml
+
+2025-12-10 13:24:31 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 5 ms.
+2025-12-10 13:24:31 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@2ca47471: 175 ms
+2025-12-10 13:24:31 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@327120c8: 22 ms
+2025-12-10 13:24:31 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@173b9122: 35 ms
+2025-12-10 13:24:31 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@726386ed: 38 ms
+2025-12-10 13:24:31 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@51650883: 12 ms
+2025-12-10 13:24:31 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@6c4f9535: 0 ms
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 10 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 15 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Leej\AppData\Local\Temp\testng-eclipse--2006226675\testng-customsuite.xml
+
+2025-12-10 13:27:36 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+2025-12-10 13:27:36 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@5a62b2a4: 220 ms
+2025-12-10 13:27:36 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@4a9419d7: 33 ms
+2025-12-10 13:27:36 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@35038141: 43 ms
+2025-12-10 13:27:36 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@173b9122: 47 ms
+2025-12-10 13:27:36 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@2449cff7: 14 ms
+2025-12-10 13:27:36 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@42a9a63e: 0 ms
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 10 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 16 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-12-10 13:29:03 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Leej\AppData\Local\Temp\testng-eclipse--2042287447\testng-customsuite.xml
+
+2025-12-10 13:29:03 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 18 ms.
+2025-12-10 13:29:04 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@1051817b: 171 ms
+2025-12-10 13:29:04 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@2f3c6ac4: 41 ms
+2025-12-10 13:29:04 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@ecf9049: 30 ms
+2025-12-10 13:29:04 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@7c18432b: 11 ms
+2025-12-10 13:29:04 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@42a9a63e: 61 ms
+2025-12-10 13:29:04 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@62da83ed: 0 ms
+2025-12-10 17:18:42 INFO  Utils:112 - [TestNG] Running:
   D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\Master.xml
 
-2025-11-16 18:30:43 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
-2025-11-16 18:30:44 INFO  TC001_AccountRegistrationtTest:19 - Clicked on My Account 
-2025-11-16 18:30:45 INFO  TC001_AccountRegistrationtTest:22 - Clicked on Register 
-2025-11-16 18:30:46 INFO  TC001_AccountRegistrationtTest:27 - Provided First Name 
-2025-11-16 18:30:46 INFO  TC001_AccountRegistrationtTest:30 - Provided Last Name 
-2025-11-16 18:30:46 INFO  TC001_AccountRegistrationtTest:33 - Provided Email 
-2025-11-16 18:30:46 INFO  TC001_AccountRegistrationtTest:36 - Provided Telephone 
-2025-11-16 18:30:46 INFO  TC001_AccountRegistrationtTest:39 - Provided Password 
-2025-11-16 18:30:46 INFO  TC001_AccountRegistrationtTest:42 - Provided Confrmed Password 
-2025-11-16 18:30:46 INFO  TC001_AccountRegistrationtTest:45 - Set Privacy Policy 
-2025-11-16 18:30:50 INFO  TC001_AccountRegistrationtTest:48 - Clicked on Continue 
-2025-11-16 18:30:52 INFO  TC001_AccountRegistrationtTest:60 - Finished TC_001_AccountRegistrationtTest
-2025-11-16 18:30:55 INFO  TC002_LoginTest:16 - Starting TC_002_LoginTest
-2025-11-16 18:30:57 INFO  TC002_LoginTest:45 -  Finished TC_002_LoginTest
-2025-11-16 18:31:03 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
-2025-11-16 18:31:05 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
-2025-11-16 18:31:05 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
-2025-11-16 18:31:16 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
-2025-11-16 18:31:16 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
-2025-11-16 18:31:28 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
-2025-11-16 18:31:28 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
-2025-11-16 18:31:39 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
-2025-11-16 18:31:39 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
-2025-11-16 18:31:41 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
-2025-11-16 18:31:44 INFO  TC004_SearchProductTest:14 -  Starting TC_004_SearchProductTest 
-2025-11-16 18:31:48 INFO  TC004_SearchProductTest:34 -  Finished TC_004_SearchProductTest 
-2025-11-16 18:31:51 INFO  TC005_AddToCartPageTest:15 -  Starting TC_005_AddToCartPageTest 
-2025-11-16 18:31:55 INFO  TC005_AddToCartPageTest:41 -  Finished TC_004_SearchProductTest 
-2025-11-16 18:36:34 INFO  Utils:112 - [TestNG] Running:
+2025-12-10 17:18:45 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-12-10 17:18:45 INFO  TC001_AccountRegistrationtTest:25 - Clicked on My Account 
+2025-12-10 17:18:48 INFO  TC002_LoginTest:16 - Starting TC_002_LoginTest
+2025-12-10 17:18:53 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:18:54 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:18:54 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:18:54 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:18:54 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:22:22 INFO  Utils:112 - [TestNG] Running:
   D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\Master.xml
 
-2025-11-16 18:36:38 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
-2025-11-16 18:36:38 INFO  TC001_AccountRegistrationtTest:19 - Clicked on My Account 
-2025-11-16 18:36:39 INFO  TC001_AccountRegistrationtTest:22 - Clicked on Register 
-2025-11-16 18:36:39 INFO  TC001_AccountRegistrationtTest:27 - Provided First Name 
-2025-11-16 18:36:39 INFO  TC001_AccountRegistrationtTest:30 - Provided Last Name 
-2025-11-16 18:36:40 INFO  TC001_AccountRegistrationtTest:33 - Provided Email 
-2025-11-16 18:36:40 INFO  TC001_AccountRegistrationtTest:36 - Provided Telephone 
-2025-11-16 18:36:40 INFO  TC001_AccountRegistrationtTest:39 - Provided Password 
-2025-11-16 18:36:40 INFO  TC001_AccountRegistrationtTest:42 - Provided Confrmed Password 
-2025-11-16 18:36:40 INFO  TC001_AccountRegistrationtTest:45 - Set Privacy Policy 
-2025-11-16 18:36:43 INFO  TC001_AccountRegistrationtTest:48 - Clicked on Continue 
-2025-11-16 18:36:45 INFO  TC001_AccountRegistrationtTest:60 - Finished TC_001_AccountRegistrationtTest
-2025-11-16 18:36:48 INFO  TC002_LoginTest:16 - Starting TC_002_LoginTest
-2025-11-16 18:36:50 INFO  TC002_LoginTest:45 -  Finished TC_002_LoginTest
-2025-11-16 18:36:55 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
-2025-11-16 18:36:57 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
-2025-11-16 18:36:58 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
-2025-11-16 18:37:09 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
-2025-11-16 18:37:09 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
-2025-11-16 18:37:20 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
-2025-11-16 18:37:20 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
-2025-11-16 18:37:31 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
-2025-11-16 18:37:31 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
-2025-11-16 18:37:34 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
-2025-11-16 18:37:54 INFO  TC005_AddToCartPageTest:15 -  Starting TC_005_AddToCartPageTest 
-2025-11-16 18:37:57 INFO  TC005_AddToCartPageTest:41 -  Finished TC_004_SearchProductTest 
+2025-12-10 17:22:25 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-12-10 17:22:25 INFO  TC001_AccountRegistrationtTest:25 - Clicked on My Account 
+2025-12-10 17:22:28 INFO  TC002_LoginTest:16 - Starting TC_002_LoginTest
+2025-12-10 17:22:33 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:22:33 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:22:34 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:22:34 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:22:34 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:22:37 INFO  TC004_SearchProductTest:14 -  Starting TC_004_SearchProductTest 
+2025-12-10 17:22:41 INFO  TC005_AddToCartPageTest:15 -  Starting TC_005_AddToCartPageTest 
+2025-12-10 17:24:20 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\Master.xml
+
+2025-12-10 17:24:24 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-12-10 17:24:24 INFO  TC001_AccountRegistrationtTest:25 - Clicked on My Account 
+2025-12-10 17:24:27 INFO  TC002_LoginTest:16 - Starting TC_002_LoginTest
+2025-12-10 17:24:34 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:24:35 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:24:35 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:24:36 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:24:36 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:24:40 INFO  TC004_SearchProductTest:14 -  Starting TC_004_SearchProductTest 
+2025-12-10 17:27:34 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\Master.xml
+
+2025-12-10 17:27:37 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-12-10 17:27:38 INFO  TC001_AccountRegistrationtTest:25 - Clicked on My Account 
+2025-12-10 17:27:41 INFO  TC002_LoginTest:16 - Starting TC_002_LoginTest
+2025-12-10 17:27:46 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:27:47 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:27:47 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:27:48 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:27:48 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:27:51 INFO  TC004_SearchProductTest:14 -  Starting TC_004_SearchProductTest 
+2025-12-10 17:27:56 INFO  TC005_AddToCartPageTest:15 -  Starting TC_005_AddToCartPageTest 
+2025-12-10 17:29:13 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\Master.xml
+
+2025-12-10 17:29:16 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-12-10 17:29:16 INFO  TC001_AccountRegistrationtTest:25 - Clicked on My Account 
+2025-12-10 17:29:20 INFO  TC002_LoginTest:16 - Starting TC_002_LoginTest
+2025-12-10 17:29:24 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:29:25 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:29:25 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:29:26 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:29:26 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:29:29 INFO  TC004_SearchProductTest:14 -  Starting TC_004_SearchProductTest 
+2025-12-10 17:29:32 INFO  TC005_AddToCartPageTest:15 -  Starting TC_005_AddToCartPageTest 
+2025-12-10 17:33:58 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\Master.xml
+
+2025-12-10 17:34:02 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-12-10 17:34:02 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (4dd66de68f278a3a4ce8a953ec6ec145)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:34:02 INFO  TC001_AccountRegistrationtTest:25 - Clicked on My Account 
+2025-12-10 17:34:03 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (4dd66de68f278a3a4ce8a953ec6ec145)] -> xpath: //a[normalize-space()='Register']]
+2025-12-10 17:34:03 INFO  TC001_AccountRegistrationtTest:28 - Clicked on Register 
+2025-12-10 17:34:03 INFO  TC001_AccountRegistrationtTest:33 - Provided First Name 
+2025-12-10 17:34:03 INFO  TC001_AccountRegistrationtTest:36 - Provided Last Name 
+2025-12-10 17:34:03 INFO  TC001_AccountRegistrationtTest:39 - Provided Email 
+2025-12-10 17:34:03 INFO  TC001_AccountRegistrationtTest:42 - Provided Telephone 
+2025-12-10 17:34:03 INFO  TC001_AccountRegistrationtTest:45 - Provided Password 
+2025-12-10 17:34:04 INFO  TC001_AccountRegistrationtTest:48 - Provided Confrmed Password 
+2025-12-10 17:34:04 INFO  TC001_AccountRegistrationtTest:51 - Set Privacy Policy 
+2025-12-10 17:34:06 INFO  TC001_AccountRegistrationtTest:54 - Clicked on Continue 
+2025-12-10 17:34:08 INFO  TC001_AccountRegistrationtTest:65 - Finished TC_001_AccountRegistrationtTest
+2025-12-10 17:34:11 INFO  TC002_LoginTest:16 - Starting TC_002_LoginTest
+2025-12-10 17:34:11 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (b32de5a1f610b310b6673704321aebd6)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:34:12 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (b32de5a1f610b310b6673704321aebd6)] -> link text: Login]
+2025-12-10 17:34:13 INFO  TC002_LoginTest:45 -  Finished TC_002_LoginTest
+2025-12-10 17:34:18 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:34:18 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (79fb4cac9efa53193418cd91caf3e324)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:34:19 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (79fb4cac9efa53193418cd91caf3e324)] -> link text: Login]
+2025-12-10 17:34:20 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-12-10 17:34:20 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:34:20 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (79fb4cac9efa53193418cd91caf3e324)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:34:21 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (79fb4cac9efa53193418cd91caf3e324)] -> link text: Login]
+2025-12-10 17:34:31 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-12-10 17:34:31 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:34:31 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (79fb4cac9efa53193418cd91caf3e324)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:34:32 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (79fb4cac9efa53193418cd91caf3e324)] -> link text: Login]
+2025-12-10 17:34:42 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-12-10 17:34:42 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:34:43 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (79fb4cac9efa53193418cd91caf3e324)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:34:43 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (79fb4cac9efa53193418cd91caf3e324)] -> link text: Login]
+2025-12-10 17:34:54 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-12-10 17:34:54 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:34:54 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (79fb4cac9efa53193418cd91caf3e324)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:34:54 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (79fb4cac9efa53193418cd91caf3e324)] -> link text: Login]
+2025-12-10 17:34:55 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-12-10 17:34:58 INFO  TC004_SearchProductTest:14 -  Starting TC_004_SearchProductTest 
+2025-12-10 17:34:58 INFO  HomePage:66 - Entered text: mac
+2025-12-10 17:34:59 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (9c0f773e23ae566f634ee094563e72bf)] -> xpath: //div[@id='search']//button[@type='button']]
+2025-12-10 17:34:59 INFO  TC004_SearchProductTest:34 -  Finished TC_004_SearchProductTest 
+2025-12-10 17:35:02 INFO  TC005_AddToCartPageTest:15 -  Starting TC_005_AddToCartPageTest 
+2025-12-10 17:35:02 INFO  HomePage:66 - Entered text: iPhone
+2025-12-10 17:35:03 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (e8b3ffc9af992335f7225316d9cf750e)] -> xpath: //div[@id='search']//button[@type='button']]
+2025-12-10 17:35:04 INFO  TC005_AddToCartPageTest:41 -  Finished TC_004_SearchProductTest 
+2025-12-10 17:35:06 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (fd25d933acf926e915ca67bd96f66645)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:35:07 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (fd25d933acf926e915ca67bd96f66645)] -> xpath: //a[normalize-space()='Register']]
+2025-12-10 17:35:17 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (fd25d933acf926e915ca67bd96f66645)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:38:38 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\Master.xml
+
+2025-12-10 17:38:42 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (ef6a5f7d944dc8945e8badc9b7cad106)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:38:43 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (ef6a5f7d944dc8945e8badc9b7cad106)] -> xpath: //a[normalize-space()='Register']]
+2025-12-10 17:38:59 INFO  MyAccountPage:53 - Clicked element: Proxy element for: DefaultElementLocator 'By.xpath: //div[@class='list-group']//a[text()='Logout']'
+2025-12-10 17:39:03 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (ef6a5f7d944dc8945e8badc9b7cad106)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:39:03 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (ef6a5f7d944dc8945e8badc9b7cad106)] -> link text: Login]
+2025-12-10 17:39:24 INFO  HomePage:66 - Entered text: iPhone
+2025-12-10 17:39:25 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (ef6a5f7d944dc8945e8badc9b7cad106)] -> xpath: //div[@id='search']//button[@type='button']]
+2025-12-10 17:45:20 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\Master.xml
+
+2025-12-10 17:45:25 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (c8c5a0a3b633f6222aef467d75503ab0)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:45:26 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (c8c5a0a3b633f6222aef467d75503ab0)] -> xpath: //a[normalize-space()='Register']]
+2025-12-10 17:45:26 INFO  AccountRegistrationPage:66 - Entered text: YSDLL
+2025-12-10 17:45:26 INFO  AccountRegistrationPage:66 - Entered text: FPCFQ
+2025-12-10 17:45:26 INFO  AccountRegistrationPage:66 - Entered text: ktnJN@gmail.com
+2025-12-10 17:45:26 INFO  AccountRegistrationPage:66 - Entered text: 1234567
+2025-12-10 17:45:43 INFO  MyAccountPage:53 - Clicked element: Proxy element for: DefaultElementLocator 'By.xpath: //div[@class='list-group']//a[text()='Logout']'
+2025-12-10 17:45:46 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (c8c5a0a3b633f6222aef467d75503ab0)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:45:46 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (c8c5a0a3b633f6222aef467d75503ab0)] -> link text: Login]
+2025-12-10 17:46:07 INFO  HomePage:66 - Entered text: iPhone
+2025-12-10 17:46:08 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (c8c5a0a3b633f6222aef467d75503ab0)] -> xpath: //div[@id='search']//button[@type='button']]
+2025-12-10 17:51:12 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\Master.xml
+
+2025-12-10 17:51:16 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (3b847d85113161c92dc984eca85e79f1)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:51:17 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (3b847d85113161c92dc984eca85e79f1)] -> xpath: //a[normalize-space()='Register']]
+2025-12-10 17:51:18 INFO  AccountRegistrationPage:66 - Entered text: RWIJL
+2025-12-10 17:51:18 INFO  AccountRegistrationPage:66 - Entered text: SJRBK
+2025-12-10 17:51:18 INFO  AccountRegistrationPage:66 - Entered text: LJhCv@gmail.com
+2025-12-10 17:51:18 INFO  AccountRegistrationPage:66 - Entered text: 1234567
+2025-12-10 17:51:18 INFO  AccountRegistrationPage:66 - Entered text: test123
+2025-12-10 17:51:18 INFO  AccountRegistrationPage:66 - Entered text: test123
+2025-12-10 17:51:19 INFO  AccountRegistrationPage:53 - Clicked element: [[ChromeDriver: chrome on windows (3b847d85113161c92dc984eca85e79f1)] -> xpath: //input[@name='agree']]
+2025-12-10 17:51:35 INFO  MyAccountPage:53 - Clicked element: Proxy element for: DefaultElementLocator 'By.xpath: //div[@class='list-group']//a[text()='Logout']'
+2025-12-10 17:51:38 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (3b847d85113161c92dc984eca85e79f1)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:51:39 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (3b847d85113161c92dc984eca85e79f1)] -> link text: Login]
+2025-12-10 17:51:59 INFO  HomePage:66 - Entered text: iPhone
+2025-12-10 17:52:00 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (3b847d85113161c92dc984eca85e79f1)] -> xpath: //div[@id='search']//button[@type='button']]
+2025-12-10 17:54:23 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\Master.xml
+
+2025-12-10 17:54:27 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (fd9c841bd37e78db6c300b55fc13f6e5)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:54:27 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (fd9c841bd37e78db6c300b55fc13f6e5)] -> xpath: //a[normalize-space()='Register']]
+2025-12-10 17:54:27 INFO  AccountRegistrationPage:66 - Entered text: VFCDS
+2025-12-10 17:54:28 INFO  AccountRegistrationPage:66 - Entered text: OCDUJ
+2025-12-10 17:54:28 INFO  AccountRegistrationPage:66 - Entered text: azpLW@gmail.com
+2025-12-10 17:54:28 INFO  AccountRegistrationPage:66 - Entered text: 1234567
+2025-12-10 17:54:28 INFO  AccountRegistrationPage:66 - Entered text: test@123
+2025-12-10 17:54:28 INFO  AccountRegistrationPage:66 - Entered text: test@123
+2025-12-10 17:54:28 INFO  AccountRegistrationPage:53 - Clicked element: [[ChromeDriver: chrome on windows (fd9c841bd37e78db6c300b55fc13f6e5)] -> xpath: //input[@name='agree']]
+2025-12-10 17:54:44 INFO  MyAccountPage:53 - Clicked element: Proxy element for: DefaultElementLocator 'By.xpath: //div[@class='list-group']//a[text()='Logout']'
+2025-12-10 17:54:48 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (fd9c841bd37e78db6c300b55fc13f6e5)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:54:48 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (fd9c841bd37e78db6c300b55fc13f6e5)] -> link text: Login]
+2025-12-10 17:54:49 INFO  HomePage:66 - Entered text: iPhone
+2025-12-10 17:54:50 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (fd9c841bd37e78db6c300b55fc13f6e5)] -> xpath: //div[@id='search']//button[@type='button']]
+2025-12-10 17:55:01 INFO  CheckoutPage:66 - Entered text: GRVKR
+2025-12-10 17:56:54 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\testng.xml
+
+2025-12-10 17:56:57 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-12-10 17:56:57 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (c3037a68c3bc2e63640469f302102c29)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:56:57 INFO  TC001_AccountRegistrationtTest:25 - Clicked on My Account 
+2025-12-10 17:56:58 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (c3037a68c3bc2e63640469f302102c29)] -> xpath: //a[normalize-space()='Register']]
+2025-12-10 17:56:58 INFO  TC001_AccountRegistrationtTest:28 - Clicked on Register 
+2025-12-10 17:56:58 INFO  AccountRegistrationPage:66 - Entered text: DLRKW
+2025-12-10 17:56:58 INFO  TC001_AccountRegistrationtTest:33 - Provided First Name 
+2025-12-10 17:56:58 INFO  AccountRegistrationPage:66 - Entered text: UHHRV
+2025-12-10 17:56:58 INFO  TC001_AccountRegistrationtTest:36 - Provided Last Name 
+2025-12-10 17:56:58 INFO  AccountRegistrationPage:66 - Entered text: MdKYX@gmail.com
+2025-12-10 17:56:58 INFO  TC001_AccountRegistrationtTest:39 - Provided Email 
+2025-12-10 17:56:59 INFO  AccountRegistrationPage:66 - Entered text: 9189255976
+2025-12-10 17:56:59 INFO  TC001_AccountRegistrationtTest:42 - Provided Telephone 
+2025-12-10 17:56:59 INFO  AccountRegistrationPage:66 - Entered text: test@123
+2025-12-10 17:56:59 INFO  TC001_AccountRegistrationtTest:45 - Provided Password 
+2025-12-10 17:56:59 INFO  AccountRegistrationPage:66 - Entered text: test@123
+2025-12-10 17:56:59 INFO  TC001_AccountRegistrationtTest:48 - Provided Confrmed Password 
+2025-12-10 17:56:59 INFO  AccountRegistrationPage:53 - Clicked element: [[ChromeDriver: chrome on windows (c3037a68c3bc2e63640469f302102c29)] -> xpath: //input[@name='agree']]
+2025-12-10 17:56:59 INFO  TC001_AccountRegistrationtTest:51 - Set Privacy Policy 
+2025-12-10 17:57:02 INFO  TC001_AccountRegistrationtTest:54 - Clicked on Continue 
+2025-12-10 17:57:04 INFO  TC001_AccountRegistrationtTest:65 - Finished TC_001_AccountRegistrationtTest
+2025-12-10 17:57:37 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\Master.xml
+
+2025-12-10 17:57:41 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-12-10 17:57:41 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (af316227813c1a8db254689569e8c089)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:57:41 INFO  TC001_AccountRegistrationtTest:25 - Clicked on My Account 
+2025-12-10 17:57:42 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (af316227813c1a8db254689569e8c089)] -> xpath: //a[normalize-space()='Register']]
+2025-12-10 17:57:42 INFO  TC001_AccountRegistrationtTest:28 - Clicked on Register 
+2025-12-10 17:57:42 INFO  AccountRegistrationPage:66 - Entered text: AEFTS
+2025-12-10 17:57:42 INFO  TC001_AccountRegistrationtTest:33 - Provided First Name 
+2025-12-10 17:57:42 INFO  AccountRegistrationPage:66 - Entered text: SPBDK
+2025-12-10 17:57:42 INFO  TC001_AccountRegistrationtTest:36 - Provided Last Name 
+2025-12-10 17:57:42 INFO  AccountRegistrationPage:66 - Entered text: LcEem@gmail.com
+2025-12-10 17:57:42 INFO  TC001_AccountRegistrationtTest:39 - Provided Email 
+2025-12-10 17:57:42 INFO  AccountRegistrationPage:66 - Entered text: 7419082632
+2025-12-10 17:57:42 INFO  TC001_AccountRegistrationtTest:42 - Provided Telephone 
+2025-12-10 17:57:42 INFO  AccountRegistrationPage:66 - Entered text: test@123
+2025-12-10 17:57:42 INFO  TC001_AccountRegistrationtTest:45 - Provided Password 
+2025-12-10 17:57:43 INFO  AccountRegistrationPage:66 - Entered text: test@123
+2025-12-10 17:57:43 INFO  TC001_AccountRegistrationtTest:48 - Provided Confrmed Password 
+2025-12-10 17:57:43 INFO  AccountRegistrationPage:53 - Clicked element: [[ChromeDriver: chrome on windows (af316227813c1a8db254689569e8c089)] -> xpath: //input[@name='agree']]
+2025-12-10 17:57:43 INFO  TC001_AccountRegistrationtTest:51 - Set Privacy Policy 
+2025-12-10 17:57:45 INFO  TC001_AccountRegistrationtTest:54 - Clicked on Continue 
+2025-12-10 17:57:47 INFO  TC001_AccountRegistrationtTest:65 - Finished TC_001_AccountRegistrationtTest
+2025-12-10 17:57:50 INFO  TC002_LoginTest:16 - Starting TC_002_LoginTest
+2025-12-10 17:57:50 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (8a9d435485582ae8ab236756a9cd6ef3)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:57:51 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (8a9d435485582ae8ab236756a9cd6ef3)] -> link text: Login]
+2025-12-10 17:57:51 INFO  TC002_LoginTest:45 -  Finished TC_002_LoginTest
+2025-12-10 17:57:55 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:57:56 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (77e54ad33fc1913fc69e237517a1c1d5)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:57:56 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (77e54ad33fc1913fc69e237517a1c1d5)] -> link text: Login]
+2025-12-10 17:58:07 INFO  MyAccountPage:53 - Clicked element: Proxy element for: DefaultElementLocator 'By.xpath: //div[@class='list-group']//a[text()='Logout']'
+2025-12-10 17:58:07 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-12-10 17:58:07 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:58:07 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (77e54ad33fc1913fc69e237517a1c1d5)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:58:08 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (77e54ad33fc1913fc69e237517a1c1d5)] -> link text: Login]
+2025-12-10 17:58:18 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-12-10 17:58:18 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:58:18 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (77e54ad33fc1913fc69e237517a1c1d5)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:58:19 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (77e54ad33fc1913fc69e237517a1c1d5)] -> link text: Login]
+2025-12-10 17:58:29 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-12-10 17:58:29 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:58:30 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (77e54ad33fc1913fc69e237517a1c1d5)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:58:30 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (77e54ad33fc1913fc69e237517a1c1d5)] -> link text: Login]
+2025-12-10 17:58:41 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-12-10 17:58:41 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 17:58:41 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (77e54ad33fc1913fc69e237517a1c1d5)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:58:41 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (77e54ad33fc1913fc69e237517a1c1d5)] -> link text: Login]
+2025-12-10 17:58:52 INFO  MyAccountPage:53 - Clicked element: Proxy element for: DefaultElementLocator 'By.xpath: //div[@class='list-group']//a[text()='Logout']'
+2025-12-10 17:58:52 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-12-10 17:58:54 INFO  TC004_SearchProductTest:14 -  Starting TC_004_SearchProductTest 
+2025-12-10 17:58:55 INFO  HomePage:66 - Entered text: mac
+2025-12-10 17:58:56 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (fb79c3c04591826577a4bf2159883440)] -> xpath: //div[@id='search']//button[@type='button']]
+2025-12-10 17:58:56 INFO  TC004_SearchProductTest:34 -  Finished TC_004_SearchProductTest 
+2025-12-10 17:58:58 INFO  TC005_AddToCartPageTest:15 -  Starting TC_005_AddToCartPageTest 
+2025-12-10 17:58:58 INFO  HomePage:66 - Entered text: iPhone
+2025-12-10 17:58:59 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (1b32dfc749872b70fa95b760615f6522)] -> xpath: //div[@id='search']//button[@type='button']]
+2025-12-10 17:59:00 INFO  TC005_AddToCartPageTest:41 -  Finished TC_004_SearchProductTest 
+2025-12-10 17:59:03 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (f609d1fada4ffb14c9e998697fbb6288)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:59:03 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (f609d1fada4ffb14c9e998697fbb6288)] -> xpath: //a[normalize-space()='Register']]
+2025-12-10 17:59:04 INFO  AccountRegistrationPage:66 - Entered text: CQCMY
+2025-12-10 17:59:04 INFO  AccountRegistrationPage:66 - Entered text: GFMYX
+2025-12-10 17:59:04 INFO  AccountRegistrationPage:66 - Entered text: WaynH@gmail.com
+2025-12-10 17:59:04 INFO  AccountRegistrationPage:66 - Entered text: 1234567
+2025-12-10 17:59:04 INFO  AccountRegistrationPage:66 - Entered text: test@123
+2025-12-10 17:59:04 INFO  AccountRegistrationPage:66 - Entered text: test@123
+2025-12-10 17:59:05 INFO  AccountRegistrationPage:53 - Clicked element: [[ChromeDriver: chrome on windows (f609d1fada4ffb14c9e998697fbb6288)] -> xpath: //input[@name='agree']]
+2025-12-10 17:59:21 INFO  MyAccountPage:53 - Clicked element: Proxy element for: DefaultElementLocator 'By.xpath: //div[@class='list-group']//a[text()='Logout']'
+2025-12-10 17:59:24 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (f609d1fada4ffb14c9e998697fbb6288)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 17:59:24 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (f609d1fada4ffb14c9e998697fbb6288)] -> link text: Login]
+2025-12-10 17:59:25 INFO  HomePage:66 - Entered text: iPhone
+2025-12-10 17:59:26 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (f609d1fada4ffb14c9e998697fbb6288)] -> xpath: //div[@id='search']//button[@type='button']]
+2025-12-10 17:59:37 INFO  CheckoutPage:66 - Entered text: KKMOD
+2025-12-10 18:05:38 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\Master.xml
+
+2025-12-10 18:05:41 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (8c568c8c495b5bab7c6f5e2e34707e8b)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 18:05:42 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (8c568c8c495b5bab7c6f5e2e34707e8b)] -> xpath: //a[normalize-space()='Register']]
+2025-12-10 18:05:42 INFO  AccountRegistrationPage:66 - Entered text: MRZKT
+2025-12-10 18:05:42 INFO  AccountRegistrationPage:66 - Entered text: MSIHI
+2025-12-10 18:05:42 INFO  AccountRegistrationPage:66 - Entered text: QJLUK@gmail.com
+2025-12-10 18:05:42 INFO  AccountRegistrationPage:66 - Entered text: 1234567
+2025-12-10 18:05:43 INFO  AccountRegistrationPage:66 - Entered text: test@123
+2025-12-10 18:05:43 INFO  AccountRegistrationPage:66 - Entered text: test@123
+2025-12-10 18:05:43 INFO  AccountRegistrationPage:53 - Clicked element: [[ChromeDriver: chrome on windows (8c568c8c495b5bab7c6f5e2e34707e8b)] -> xpath: //input[@name='agree']]
+2025-12-10 18:05:59 INFO  MyAccountPage:53 - Clicked element: Proxy element for: DefaultElementLocator 'By.xpath: //div[@class='list-group']//a[text()='Logout']'
+2025-12-10 18:06:02 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (8c568c8c495b5bab7c6f5e2e34707e8b)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 18:06:03 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (8c568c8c495b5bab7c6f5e2e34707e8b)] -> link text: Login]
+2025-12-10 18:06:04 INFO  HomePage:66 - Entered text: iPhone
+2025-12-10 18:06:04 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (8c568c8c495b5bab7c6f5e2e34707e8b)] -> xpath: //div[@id='search']//button[@type='button']]
+2025-12-10 18:06:15 INFO  CheckoutPage:66 - Entered text: NLUWC
+2025-12-10 18:06:22 INFO  CheckoutPage:72 - Dropdown selected by text: India
+2025-12-10 18:12:57 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\Master.xml
+
+2025-12-10 18:13:01 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (c62ee41db5238f9236d0a832736bbfcc)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 18:13:02 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (c62ee41db5238f9236d0a832736bbfcc)] -> xpath: //a[normalize-space()='Register']]
+2025-12-10 18:13:02 INFO  AccountRegistrationPage:66 - Entered text: FKRNL
+2025-12-10 18:13:02 INFO  AccountRegistrationPage:66 - Entered text: LYBLW
+2025-12-10 18:13:02 INFO  AccountRegistrationPage:66 - Entered text: OyZJa@gmail.com
+2025-12-10 18:13:02 INFO  AccountRegistrationPage:66 - Entered text: 1234567
+2025-12-10 18:13:03 INFO  AccountRegistrationPage:66 - Entered text: test@123
+2025-12-10 18:13:03 INFO  AccountRegistrationPage:66 - Entered text: test@123
+2025-12-10 18:13:03 INFO  AccountRegistrationPage:53 - Clicked element: [[ChromeDriver: chrome on windows (c62ee41db5238f9236d0a832736bbfcc)] -> xpath: //input[@name='agree']]
+2025-12-10 18:13:16 INFO  AccountRegistrationPage:53 - Clicked element: Proxy element for: DefaultElementLocator 'By.xpath: //input[@value='Continue']'
+2025-12-10 18:13:29 INFO  MyAccountPage:53 - Clicked element: Proxy element for: DefaultElementLocator 'By.xpath: //div[@class='list-group']//a[text()='Logout']'
+2025-12-10 18:13:32 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (c62ee41db5238f9236d0a832736bbfcc)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 18:13:33 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (c62ee41db5238f9236d0a832736bbfcc)] -> link text: Login]
+2025-12-10 18:13:33 INFO  LoginPage:66 - Entered text: OyZJa@gmail.com
+2025-12-10 18:13:34 INFO  LoginPage:66 - Entered text: test@123
+2025-12-10 18:13:44 INFO  LoginPage:53 - Clicked element: Proxy element for: DefaultElementLocator 'By.xpath: //input[@value='Login']'
+2025-12-10 18:13:45 INFO  HomePage:66 - Entered text: iPhone
+2025-12-10 18:13:45 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (c62ee41db5238f9236d0a832736bbfcc)] -> xpath: //div[@id='search']//button[@type='button']]
+2025-12-10 18:13:46 INFO  SearchPage:66 - Entered text: 2
+2025-12-10 18:13:47 INFO  SearchPage:53 - Clicked element: [[ChromeDriver: chrome on windows (c62ee41db5238f9236d0a832736bbfcc)] -> xpath: //button[@id='button-cart']]
+2025-12-10 18:13:50 INFO  ShoppingCartPage:53 - Clicked element: [[ChromeDriver: chrome on windows (c62ee41db5238f9236d0a832736bbfcc)] -> xpath: //div[@id='cart']]
+2025-12-10 18:13:51 INFO  ShoppingCartPage:53 - Clicked element: [[ChromeDriver: chrome on windows (c62ee41db5238f9236d0a832736bbfcc)] -> xpath: //strong[normalize-space()='View Cart']]
+2025-12-10 18:13:54 INFO  ShoppingCartPage:53 - Clicked element: [[ChromeDriver: chrome on windows (c62ee41db5238f9236d0a832736bbfcc)] -> xpath: //a[text()='Checkout']]
+2025-12-10 18:13:58 INFO  CheckoutPage:66 - Entered text: LRJWA
+2025-12-10 18:14:05 INFO  CheckoutPage:72 - Dropdown selected by text: India
+2025-12-10 18:14:06 INFO  CheckoutPage:72 - Dropdown selected by text: Delhi
+2025-12-10 18:14:07 INFO  CheckoutPage:53 - Clicked element: [[ChromeDriver: chrome on windows (c62ee41db5238f9236d0a832736bbfcc)] -> xpath: //input[@id='button-payment-address']]
+2025-12-10 18:14:09 INFO  CheckoutPage:53 - Clicked element: [[ChromeDriver: chrome on windows (c62ee41db5238f9236d0a832736bbfcc)] -> xpath: //input[@id='button-shipping-address']]
+2025-12-10 18:14:41 INFO  Utils:112 - [TestNG] Running:
+  D:\dev\WorkSE\Selenium_Eclipse\Opencartappv121\Master.xml
+
+2025-12-10 18:14:45 INFO  TC001_AccountRegistrationtTest:15 - Starting TC_001_AccountRegistrationtTest
+2025-12-10 18:14:45 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (0b4e5676ca75d669711aaf6f6ca28385)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 18:14:45 INFO  TC001_AccountRegistrationtTest:25 - Clicked on My Account 
+2025-12-10 18:14:46 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (0b4e5676ca75d669711aaf6f6ca28385)] -> xpath: //a[normalize-space()='Register']]
+2025-12-10 18:14:46 INFO  TC001_AccountRegistrationtTest:28 - Clicked on Register 
+2025-12-10 18:14:46 INFO  AccountRegistrationPage:66 - Entered text: LPWJP
+2025-12-10 18:14:46 INFO  TC001_AccountRegistrationtTest:33 - Provided First Name 
+2025-12-10 18:14:46 INFO  AccountRegistrationPage:66 - Entered text: RURQT
+2025-12-10 18:14:46 INFO  TC001_AccountRegistrationtTest:36 - Provided Last Name 
+2025-12-10 18:14:47 INFO  AccountRegistrationPage:66 - Entered text: wIyoS@gmail.com
+2025-12-10 18:14:47 INFO  TC001_AccountRegistrationtTest:39 - Provided Email 
+2025-12-10 18:14:47 INFO  AccountRegistrationPage:66 - Entered text: 2344187251
+2025-12-10 18:14:47 INFO  TC001_AccountRegistrationtTest:42 - Provided Telephone 
+2025-12-10 18:14:47 INFO  AccountRegistrationPage:66 - Entered text: test@123
+2025-12-10 18:14:47 INFO  TC001_AccountRegistrationtTest:45 - Provided Password 
+2025-12-10 18:14:47 INFO  AccountRegistrationPage:66 - Entered text: test@123
+2025-12-10 18:14:47 INFO  TC001_AccountRegistrationtTest:48 - Provided Confrmed Password 
+2025-12-10 18:14:48 INFO  AccountRegistrationPage:53 - Clicked element: [[ChromeDriver: chrome on windows (0b4e5676ca75d669711aaf6f6ca28385)] -> xpath: //input[@name='agree']]
+2025-12-10 18:14:48 INFO  TC001_AccountRegistrationtTest:51 - Set Privacy Policy 
+2025-12-10 18:15:01 INFO  AccountRegistrationPage:53 - Clicked element: Proxy element for: DefaultElementLocator 'By.xpath: //input[@value='Continue']'
+2025-12-10 18:15:01 INFO  TC001_AccountRegistrationtTest:54 - Clicked on Continue 
+2025-12-10 18:15:03 INFO  TC001_AccountRegistrationtTest:65 - Finished TC_001_AccountRegistrationtTest
+2025-12-10 18:15:06 INFO  TC002_LoginTest:16 - Starting TC_002_LoginTest
+2025-12-10 18:15:06 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (5212aeadd93d2a39d16ed623ca38e1db)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 18:15:07 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (5212aeadd93d2a39d16ed623ca38e1db)] -> link text: Login]
+2025-12-10 18:15:07 INFO  LoginPage:66 - Entered text: leejtraining@gmail.com
+2025-12-10 18:15:07 INFO  LoginPage:66 - Entered text: test@123
+2025-12-10 18:15:17 INFO  LoginPage:53 - Clicked element: Proxy element for: DefaultElementLocator 'By.xpath: //input[@value='Login']'
+2025-12-10 18:15:17 INFO  TC002_LoginTest:45 -  Finished TC_002_LoginTest
+2025-12-10 18:15:23 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 18:15:23 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (3af1a4c1d5f7a286478b58f5b945258b)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 18:15:24 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (3af1a4c1d5f7a286478b58f5b945258b)] -> link text: Login]
+2025-12-10 18:15:24 INFO  LoginPage:66 - Entered text: leejtraining@gmail.com
+2025-12-10 18:15:24 INFO  LoginPage:66 - Entered text: test@123
+2025-12-10 18:15:35 INFO  LoginPage:53 - Clicked element: Proxy element for: DefaultElementLocator 'By.xpath: //input[@value='Login']'
+2025-12-10 18:15:46 INFO  MyAccountPage:53 - Clicked element: Proxy element for: DefaultElementLocator 'By.xpath: //div[@class='list-group']//a[text()='Logout']'
+2025-12-10 18:15:46 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-12-10 18:15:46 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 18:15:46 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (3af1a4c1d5f7a286478b58f5b945258b)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 18:15:46 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (3af1a4c1d5f7a286478b58f5b945258b)] -> link text: Login]
+2025-12-10 18:15:47 INFO  LoginPage:66 - Entered text: lakshmi@yahoo.com
+2025-12-10 18:15:47 INFO  LoginPage:66 - Entered text: Laxmi
+2025-12-10 18:15:47 INFO  LoginPage:53 - Clicked element: [[ChromeDriver: chrome on windows (3af1a4c1d5f7a286478b58f5b945258b)] -> xpath: //input[@value='Login']]
+2025-12-10 18:15:57 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-12-10 18:15:57 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 18:15:58 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (3af1a4c1d5f7a286478b58f5b945258b)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 18:15:58 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (3af1a4c1d5f7a286478b58f5b945258b)] -> link text: Login]
+2025-12-10 18:15:58 INFO  LoginPage:66 - Entered text: laksh@yahoo.com
+2025-12-10 18:15:59 INFO  LoginPage:66 - Entered text: Lakshmi
+2025-12-10 18:15:59 INFO  LoginPage:53 - Clicked element: [[ChromeDriver: chrome on windows (3af1a4c1d5f7a286478b58f5b945258b)] -> xpath: //input[@value='Login']]
+2025-12-10 18:16:09 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-12-10 18:16:09 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 18:16:10 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (3af1a4c1d5f7a286478b58f5b945258b)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 18:16:10 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (3af1a4c1d5f7a286478b58f5b945258b)] -> link text: Login]
+2025-12-10 18:16:10 INFO  LoginPage:66 - Entered text: laks@yahoo.com
+2025-12-10 18:16:11 INFO  LoginPage:66 - Entered text: xyz
+2025-12-10 18:16:11 INFO  LoginPage:53 - Clicked element: [[ChromeDriver: chrome on windows (3af1a4c1d5f7a286478b58f5b945258b)] -> xpath: //input[@value='Login']]
+2025-12-10 18:16:21 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-12-10 18:16:21 INFO  TC003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-10 18:16:21 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (3af1a4c1d5f7a286478b58f5b945258b)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 18:16:22 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (3af1a4c1d5f7a286478b58f5b945258b)] -> link text: Login]
+2025-12-10 18:16:22 INFO  LoginPage:66 - Entered text: leesh@gmail.com
+2025-12-10 18:16:23 INFO  LoginPage:66 - Entered text: test@123
+2025-12-10 18:16:33 INFO  LoginPage:53 - Clicked element: Proxy element for: DefaultElementLocator 'By.xpath: //input[@value='Login']'
+2025-12-10 18:16:44 INFO  MyAccountPage:53 - Clicked element: Proxy element for: DefaultElementLocator 'By.xpath: //div[@class='list-group']//a[text()='Logout']'
+2025-12-10 18:16:44 INFO  TC003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-12-10 18:16:47 INFO  TC004_SearchProductTest:14 -  Starting TC_004_SearchProductTest 
+2025-12-10 18:16:48 INFO  HomePage:66 - Entered text: mac
+2025-12-10 18:16:49 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (5d95488b3cf83d868070d4b1b019b450)] -> xpath: //div[@id='search']//button[@type='button']]
+2025-12-10 18:16:49 INFO  TC004_SearchProductTest:34 -  Finished TC_004_SearchProductTest 
+2025-12-10 18:16:52 INFO  TC005_AddToCartPageTest:15 -  Starting TC_005_AddToCartPageTest 
+2025-12-10 18:16:52 INFO  HomePage:66 - Entered text: iPhone
+2025-12-10 18:16:53 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (5221ec772648e71bec1bb33016c95426)] -> xpath: //div[@id='search']//button[@type='button']]
+2025-12-10 18:16:54 INFO  SearchPage:66 - Entered text: 2
+2025-12-10 18:16:54 INFO  SearchPage:53 - Clicked element: [[ChromeDriver: chrome on windows (5221ec772648e71bec1bb33016c95426)] -> xpath: //button[@id='button-cart']]
+2025-12-10 18:16:54 INFO  TC005_AddToCartPageTest:41 -  Finished TC_004_SearchProductTest 
+2025-12-10 18:16:58 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (f6a19546f2f45e1f2bd66cd59ce11379)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 18:16:58 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (f6a19546f2f45e1f2bd66cd59ce11379)] -> xpath: //a[normalize-space()='Register']]
+2025-12-10 18:16:59 INFO  AccountRegistrationPage:66 - Entered text: PSOTR
+2025-12-10 18:16:59 INFO  AccountRegistrationPage:66 - Entered text: BIVTX
+2025-12-10 18:16:59 INFO  AccountRegistrationPage:66 - Entered text: CknBR@gmail.com
+2025-12-10 18:16:59 INFO  AccountRegistrationPage:66 - Entered text: 1234567
+2025-12-10 18:16:59 INFO  AccountRegistrationPage:66 - Entered text: test@123
+2025-12-10 18:17:00 INFO  AccountRegistrationPage:66 - Entered text: test@123
+2025-12-10 18:17:00 INFO  AccountRegistrationPage:53 - Clicked element: [[ChromeDriver: chrome on windows (f6a19546f2f45e1f2bd66cd59ce11379)] -> xpath: //input[@name='agree']]
+2025-12-10 18:17:13 INFO  AccountRegistrationPage:53 - Clicked element: Proxy element for: DefaultElementLocator 'By.xpath: //input[@value='Continue']'
+2025-12-10 18:17:26 INFO  MyAccountPage:53 - Clicked element: Proxy element for: DefaultElementLocator 'By.xpath: //div[@class='list-group']//a[text()='Logout']'
+2025-12-10 18:17:30 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (f6a19546f2f45e1f2bd66cd59ce11379)] -> xpath: //span[normalize-space()='My Account']]
+2025-12-10 18:17:30 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (f6a19546f2f45e1f2bd66cd59ce11379)] -> link text: Login]
+2025-12-10 18:17:31 INFO  LoginPage:66 - Entered text: CknBR@gmail.com
+2025-12-10 18:17:31 INFO  LoginPage:66 - Entered text: test@123
+2025-12-10 18:17:41 INFO  LoginPage:53 - Clicked element: Proxy element for: DefaultElementLocator 'By.xpath: //input[@value='Login']'
+2025-12-10 18:17:42 INFO  HomePage:66 - Entered text: iPhone
+2025-12-10 18:17:43 INFO  HomePage:53 - Clicked element: [[ChromeDriver: chrome on windows (f6a19546f2f45e1f2bd66cd59ce11379)] -> xpath: //div[@id='search']//button[@type='button']]
+2025-12-10 18:17:43 INFO  SearchPage:66 - Entered text: 2
+2025-12-10 18:17:44 INFO  SearchPage:53 - Clicked element: [[ChromeDriver: chrome on windows (f6a19546f2f45e1f2bd66cd59ce11379)] -> xpath: //button[@id='button-cart']]
+2025-12-10 18:17:47 INFO  ShoppingCartPage:53 - Clicked element: [[ChromeDriver: chrome on windows (f6a19546f2f45e1f2bd66cd59ce11379)] -> xpath: //div[@id='cart']]
+2025-12-10 18:17:48 INFO  ShoppingCartPage:53 - Clicked element: [[ChromeDriver: chrome on windows (f6a19546f2f45e1f2bd66cd59ce11379)] -> xpath: //strong[normalize-space()='View Cart']]
+2025-12-10 18:17:51 INFO  ShoppingCartPage:53 - Clicked element: [[ChromeDriver: chrome on windows (f6a19546f2f45e1f2bd66cd59ce11379)] -> xpath: //a[text()='Checkout']]
+2025-12-10 18:17:55 INFO  CheckoutPage:66 - Entered text: RIPVS
+2025-12-10 18:18:02 INFO  CheckoutPage:72 - Dropdown selected by text: India
+2025-12-10 18:18:03 INFO  CheckoutPage:72 - Dropdown selected by text: Delhi
+2025-12-10 18:18:04 INFO  CheckoutPage:53 - Clicked element: [[ChromeDriver: chrome on windows (f6a19546f2f45e1f2bd66cd59ce11379)] -> xpath: //input[@id='button-payment-address']]
+2025-12-10 18:18:05 INFO  CheckoutPage:53 - Clicked element: [[ChromeDriver: chrome on windows (f6a19546f2f45e1f2bd66cd59ce11379)] -> xpath: //input[@id='button-shipping-address']]

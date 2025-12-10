@@ -26,12 +26,12 @@ public class ShoppingCartPage extends BasePage
 	
 	public void clickItemsToNavigateToCart()
 	{
-		btnItems.click();
+		click(btnItems);
 	}
 	
 	public void clickViewCart()
 	{
-		lnkViewCart.click();
+		click(lnkViewCart);
 	}
 	
 	public String getTotalPrice()
@@ -41,6 +41,6 @@ public class ShoppingCartPage extends BasePage
 	
 	public void clickOnCheckout()
 	{
-		btnCheckout.click();
+		click(btnCheckout);
 	}
 }
